@@ -8,6 +8,20 @@ Chord charts, lyrics, tempo and other notes
 
 Charts use Nashville Number System notation with scale degrees. See [LEGEND.md](LEGEND.md) for complete notation reference.
 
+## iReal Pro export
+
+`python3 export_irealb.py` converts `linted/` charts to an iReal Pro
+playlist: `irealb/deepcuts.html` (46 songs). Open the file in a browser
+on a device with iReal Pro and click "(All songs)" or any song link.
+
+- Nashville-number charts are resolved to letter chords via the
+  per-song `KEYS` map at the top of `export_irealb.py` — keys marked
+  `REVIEW` there still need confirming.
+- `irealb/review.txt` lists every song's key/style/tempo, converted
+  opening bars, and warnings (e.g. 5-beat pickup bars, unknown tokens).
+- Lyrics and performance annotations are not representable in iReal
+  Pro and are dropped; riff/fill bars export as N.C.
+
 ## Chart file header
 
 **Source charts** live under [`raw/`](raw/); **autofixed** copies from `python3 lint_chart.py --output-dir linted` go under [`linted/`](linted/) — tooling must not write into `raw/`. Each chart should open with a structured block right after the opening fenced code marker: `Song title:`, `Performing artist:`, `Original artist:`, `Original key:`, `Original tempo:`, `New key:`, `New tempo:` — see [raw/sledgehammer_115.md](raw/sledgehammer_115.md). Run `python3 lint_chart.py` from the repo root to validate (use `--no-metadata` while migrating older files).

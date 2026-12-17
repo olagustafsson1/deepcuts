@@ -1,0 +1,226 @@
+--- 1999 (1999-118-numbers)
+    key=F mode=maj style=Funk tempo=118
+    REVIEW: key guessed
+    bars: F/C  Bb/C | C  Bb/C | F/C  Bb/C | C  Bb/C | F/C  Bb/C | C  Bb/C | F/C  Bb/C | C  Bb/C | F  Bb | C  Bb | F  Bb 
+--- A long walk (a-long-walk-73-numbers)
+    key=A- mode=min style=Rock Ballad tempo=76
+    bars: A-11 | A-11  F^7/G D^7/E | A-11 | A-11  F^7/G D^7/E | A-11 | A-11  F^7/G D^7/E | A-11 | A-11  F^7/G D^7/E | A-
+    ok
+--- All night long (all-night-long-109-numbers)
+    key=Ab mode=maj style=Funk tempo=109
+    REVIEW: Ab assumed
+    bars: Ab | Gb | Ab | Gb | Ab | Gb | Bb- | Ab | Ab | Gb | Bb- | Ab | Ab | Gb | Bb- | Ab | Ab | Gb | Bb- | Ab | Ab | G
+--- Apparently nothing (apparently-nothing-bnh-102-numbers)
+    key=A- mode=min style=R&B tempo=102
+    bars: A-11 | F7  E7b9 | A-11 | F7  E7b9 | A-11 | F7  E7b9 | A-11 | F7  E7b9 | A-11 | F7  E7b9 | A-11 | F7  E7b9 | A-
+    ok
+--- Ascension (ascension-96)
+    key=D- mode=min style=R&B tempo=96
+    bars: F/D | F/D   G | F/D | F/D   G | F/D | F/D   G | F/D | F/D   G | F/D | F/D   G | F/D | F/D   G | F/D | F/D   G 
+    ok
+--- Brother sister (brother-sister-75-numbers)
+    key=F- mode=min style=Rock Ballad tempo=75
+    bars: F-7  G-7 | F-7  G-7 | F-7  G-7 | F-7  G-7 | F-7  G-7 | F-7  G-7 | F-7  G-7 | F-7  G-7 | F-7  G-7 | F-7  G-7 | 
+    ok
+--- Can't help it (cant-help-it-100)
+    key=C mode=maj style=R&B tempo=100
+    REVIEW: key unknown
+    bars: Db7 | C | Db7 | C | Db7 | C | Db7 | C | Db7 | C | Db7 | C | A- | D7 | F-9  G7#9 | Ab Bb- C- Db | Db7 | C | Db7
+--- Day dreaming (day-dreaming-73-numbers)
+    key=Bb mode=maj style=Rock Ballad tempo=73
+    bars: G-7 | G-7 | G-7 | G-7 | Eb D Bb F | F | Eb D Bb Db | Db | G-7 | G-7 | F^7 | F^7 | C11 | C11 | F^7 | F^7 | C11 
+    ok
+--- Did I hear you say you love me (did-I-hear-you-say-you-love-me-122)
+    key=E mode=maj style=Funk tempo=122
+    bars: E | A7 | E | A7 | E | A7 | E | A7 | E | A7 | E | A7 | E | A7 | E | A7 | E | A7 | E | A7 | E | A7 | E | A7 | E 
+    ok
+--- Do like you (do-like-you-120)
+    key=Ab mode=maj style=Funk tempo=120
+    bars: Gb/Ab | Ab | Gb/Ab | Ab | Gb/Ab | Ab | Gb/Ab | Ab | Gb/Ab | Ab | Ab | Gb/Ab | Ab | Gb/Ab | Ab | Gb/Ab | Ab | G
+    ok
+--- Dream Come True (dream-come-true-116-1990)
+    key=C- mode=min style=Funk tempo=116
+    WARN extra chord "C6" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "C6" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN chord "C" truncated at beat 3+2
+    bars: Csus | C | Bbsus | Bb | Csus | C | Bbsus | Bb | Csus | C | Bbsus | Bb | Csus | C | Bbsus | Bb | Bb | Bb | Bb |
+--- Dream come true (dream-come-true-116)
+    key=C- mode=min style=Funk tempo=116
+    bars: Csus  C | Bbsus  Bb | Csus  C | Bbsus  Bb | Csus  C | Bbsus  Bb | Csus  C | Bbsus  Bb | Csus  C | Bbsus  Bb | 
+    ok
+--- Everyday (everyday-82-numbers)
+    key=Bb- mode=min style=Rock Ballad tempo=81
+    WARN extra chord "Bb" beyond 4 beats
+    bars: Eb-7b5 | Db | Bb-7 | Bb-7   Gb-7b5 | Eb-7b5 | Db | Bb-7 | Bb-7   Gb-7b5 | Eb-7b5 | Db | Bb-7 | Bb-7   Gb-7b5 |
+--- Gotta get up (gotta-get-up-75)
+    key=Bb mode=maj style=Rock Ballad tempo=75
+    bars: Z
+    ok
+--- How deep is your love (how-deep-is-your-love-90-numbers)
+    key=A mode=maj style=R&B tempo=90
+    bars: A | A | D | D-7 | A  Db-7 | Gb-7  Gb7 | B-7  Db-7 | E11 | A  Db-7 | Gb-7 | B-7 | E11 | D | Db-7 | B-7 | G7#11 
+    ok
+--- Hurry up this way again (hurry-up-this-way-again-75-numbers)
+    key=G mode=maj style=Rock Ballad tempo=75
+    bars: G-7  D7/Gb | G-/F  C/E | Eb^7  D- | C-9  F-9 | G- | F/G  C/G C-/G | C-9 | C-9 | G- | F/G  C/G C-/G | C-9 | C-9
+    ok
+--- I can't go for that (i-cant-go-for-that-109)
+    key=Eb mode=maj style=Funk tempo=109
+    REVIEW: Eb/Cm
+    bars: F- | F- | F- | F- | F- | F-  Bb | Bb | Bb  Bb | F- | F-  Bb | Bb | Bb  Bb | F- | F-  Bb | Bb | Bb  Bb | F- | F
+--- I feel for you (i-feel-for-you-121-numbers)
+    key=E mode=maj style=Funk tempo=121
+    WARN extra chord "B" beyond 4 beats
+    WARN extra chord "B" beyond 4 beats
+    WARN extra chord "B" beyond 4 beats
+    bars: n | E | E | A  E/Ab | Gb-  B7 | E | E | A  E/Ab Gb- | B7 | B7 | E | A | D | E | E | A | D | E | E7 | E7 | A  E
+--- I'm every woman (im-every-woman-119-numbers)
+    key=E- mode=min style=Funk tempo=119
+    WARN extra chord "E" beyond 4 beats
+    bars: E^9 | B/D  G-7 | C-7  C-7/Gb | Gb-7/B B Gb-7/B B | E^9 | B/D  G-7 | C-7  C-7/Gb | Gb-7/B B Gb-7/B B | E^9 | B/
+--- Jammin in the basement (jammin-in-the-basement-139)
+    key=Bb- mode=dor style=Funk tempo=139
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    bars: Eb/C F  Eb/C | F/C | Eb/C F  Eb/C | F/C | Eb/C F  Eb/C | F/C | Eb/C F  Eb/C | F/C | Eb/C F  Eb/C | F/C | Eb/C 
+--- Lost in music (lost-in-music-115)
+    key=C mode=maj style=Funk tempo=115
+    bars: D- | D-   C | G | G   C | Bb | Bb   Bb | C | C | D- | D- | G | G | Bb | Bb | C | C | D- | D- | G | G | Bb | Bb
+    ok
+--- Baby (love-never-felt-so-good-117-numbers)
+    key=E mode=maj style=Funk tempo=117
+    bars: Gb-7 Db11 D11 D11 | Gb-7 | B7 | E | Abo | Db7b9 | Gb-7 | B7 | Gb-7 | B7 | E | Abo | Db7b9 | Gb-7 | B7 | Abo | 
+    ok
+--- Min man (min-man-79)
+    key=C mode=maj style=Rock Ballad tempo=79
+    REVIEW: key unknown
+    bars: A^7  G^7/A | A^7  G^7/A | A^7  G^7/A | A^7  G^7/A | D^7  E/D | C#-7  F#7 | B-7  E11 | A^7 | D-7  G11 | C^7  Ab
+--- My cherie amour (my-cherie-amour-92-numbers)
+    key=Db mode=maj style=R&B tempo=92
+    bars: Db/Ab | Eb7#11/Ab | Db/Ab | Eb7#11/Ab | Db/Ab | Eb7#11/Ab | Db/Ab | Eb7#11/Ab  Ab7 | Db | Gbsus  Gb7 | B | Ab1
+    ok
+--- Old songs (old-songs-91)
+    key=Ab mode=maj style=R&B tempo=91
+    REVIEW: Ab major vs Bb dorian
+    bars: Bb-9 | Bb-9 | C-7 | F-7 | Bb-9 | Bb-9 | C-7 | F-7 | Bb-9 | Bb-9 | C-7 | F-7 | Bb-9 | Bb-9 | C-7 | F-7 | Bb-9 |
+--- On & on (on-and-on-80)
+    key=E- mode=min style=Rock Ballad tempo=80
+    bars: G^7/B  D^7/E | G^7/B  D^7/E | G^7/B  D^7/E | G^7/B  D^7/E | G^7/B  D^7/E | G^7/B  D^7/E | G^7/B  D^7/E | G^7/B
+    ok
+--- Rich Girl (rich-girl-85)
+    key=E mode=maj style=R&B tempo=85
+    WARN chord "B7" truncated at beat 2+4
+    WARN extra chord "B" beyond 4 beats
+    bars: E  Ab- | Db-  B | A  E/Ab | Gb-  B7 | E  Ab- | Db-  B | A  E/Ab | Gb- | E | E | A | Gb- | Bsus | Gb- Ab- Db- |
+--- Shake (shake-100)
+    key=D mode=maj style=R&B tempo=100
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "C" beyond 4 beats
+    WARN extra chord "D" beyond 4 beats
+    WARN extra chord "G" beyond 4 beats
+    WARN extra chord "F" beyond 4 beats
+    WARN extra chord "C" beyond 4 beats
+    WARN extra chord "D" beyond 4 beats
+    bars: E7#5#9 | E7#5#9 | A  B | Dsus  Ab7 | G7/E | Dsus  Ab7 | G7/E | Dsus  Ab7 | G7/E | Dsus  Ab7 | G7/E | Dsus  Ab7
+--- Sing a song (sing-a-song-122-numbers)
+    key=G mode=maj style=Funk tempo=122
+    bars: G | A-7  D11 | G | A-7  D11 | G | A-7  D11 | G | C11 | G | A-7  D11 | G | A-7  D11 | G | A-7  D11 | G | A-7  D
+    ok
+--- Sledgehammer (sledgehammer-115)
+    key=Eb mode=maj style=Funk tempo=115
+    REVIEW: "Eb dominant"
+    bars: Eb7 | Eb7 | Eb7 | Eb7 | Eb7 | Eb7 | Eb7 | Eb7 | n | n | n | n | Eb7 | Eb7 | Eb7 | Eb7 | Eb7 | Eb7 | Eb7 | Eb7 
+--- Something got me started (something-got-me-started-112)
+    key=D- mode=min style=Funk tempo=112
+    bars: Bb-9 | E-7   D | Bb-9 | E-7   D | Bb-9 | E-7   D | Bb-9 | E-7   D | Bb-9 | E-7   D | Bb-9 | E-7   D | Bb-9 | E
+    ok
+--- Space cowboy (space-cowboy-111)
+    key=Db mode=maj style=Funk tempo=111
+    bars: Eb11  F-7 | Ab11 | Gb^9/Ab | Db | C-7 | Cb | Ab11 | Db | C-7 | Cb | Gb11  Ab11 | Db-7 | Cb | Ab11 | Ab11 | Eb-
+    ok
+--- Stay this way (stay-this-way-120)
+    key=C- mode=min style=Funk tempo=120
+    bars: C-7 | A-7 | Ab^7 | G11 | C-7 | A-7 | Ab^7 | G11 | C-7 | A-7 | Ab^7 | G11 | C-7 | A-7 | Ab^7 | G11 | C-7 | A-7 
+    ok
+--- Stayin' alive (stayin-alive-90)
+    key=E mode=maj style=R&B tempo=90
+    bars: E7 | A7 | D7 | B7 | E7 | A7 | D7 | B7 | E7 | A7 | D7 | B7 | E7 | A7 | D7 | B7 | A7 | A7 | A7 | A7 | C^7 | C^7 
+    ok
+--- Still a friend of mine (still-a-friend-of-mine-87-numbers)
+    key=F#- mode=min style=R&B tempo=87
+    bars: Gb^7  E-7 | E^7  D-7 | Gb^7  E-7 | E^7  D-7 | Gb^7  E-7 | E^7  D-7 | Gb^7  E-7 | E^7  D-7 | Dadd9 | Dbadd9 | A
+    ok
+--- Street life (street-life-108-numbers)
+    key=Gb mode=maj style=Funk tempo=108
+    WARN extra chord "Db11" beyond 4 beats
+    WARN extra chord "D11" beyond 4 beats
+    WARN extra chord "Db11" beyond 4 beats
+    WARN extra chord "D11" beyond 4 beats
+    bars: Eb-7 | Ab-7 | Eb-7 | Ab-7 | Eb-7 | Ab-7 | Bb-7 | Eb-7 | Eb-7 | Ab-7 | Bb-7 | Eb-7 | Ab-7  Db11 | Bb-7  Eb7#9 |
+--- Sweet thing (sweet-thing-80-numbers)
+    key=G mode=maj style=Rock Ballad tempo=80
+    bars: G^7  C^7 | G^7  C^7 | G^7  C^7 | G^7  C^7 | G^7  C^7 | G^7  C^7 | G^7  C^7 | G^7  C^7 | G^7  C^7 | G^7  C^7 | 
+    ok
+--- Talkin' loud (talkin-loud-117)
+    key=G mode=mix style=Funk tempo=117
+    bars: D7 | A7b13 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7 | G7
+    ok
+--- There's nothing like this (theres-nothing-like-this-72-numbers)
+    key=G mode=maj style=Rock Ballad tempo=72
+    bars: G^9 | G^9 | G^9 | G^9 | G^9 | G^9 | G^9 | G^9 | G^9 | G^9 | G^9 | G^9 | C^9 | C^9 | G^9 | G^9 | F^7  Eb-7 D11 
+    ok
+--- Thinking of you (thinking-of-you-100)
+    key=Ab mode=maj style=R&B tempo=100
+    REVIEW: key guessed
+    bars: F-  C- | Db^7  Ab^7 | F-  C- | Db^7  Ab^7 | F-  C- | Db^7  Ab^7 | F-  C- | Db^7  Ab^7 | Db^7  Ab^7 | Db^7  Ab^
+--- Too soon you're old (too-soon-youre-old-71-numbers)
+    key=A- mode=min style=Rock Ballad tempo=71
+    bars: E-7 | E-7 | E-7 | E-7 | E-7 | E-7 | E-7 | A-7 | D-7 | E-7 | D-7 | E-7 | D-7 | E-7 | A-7 | A-7 | E-7 | E-7 | E-
+    ok
+--- Vad du ser är vad du får (vad-du-ser-ar-vad-du-far-101-numbers)
+    key=B mode=maj style=R&B tempo=101
+    bars: B | B | E | E | B | B | E | E | B | B | E | E | B | B | E | E | B | B | E | E | Ab-7  Gb-7 | E | Gb11 | Gb11 |
+    ok
+--- Walk on by (walk-on-by-100-numbers)
+    key=A- mode=min style=R&B tempo=100
+    bars: B-7 | B-7 | B-7 | B-7  E | B-7  E | B-7  E | A-7 | B-7 | A-7 | B-7 | E-7 | B-7 | C^7 | D | G^7 | C^7 | G^7 | C
+    ok
+--- You are the universe (you-are-the-universe-115)
+    key=F mode=maj style=Funk tempo=115
+    bars: Bb  A-7 | D-7  F11 | Bb  A-7 | D-7  F11 | Bb | Bb | A-7 | D-7 | Bb | Bb | A-7 | D-7 | Bb | Bb | A-7 | D-7 | Bb
+    ok
+--- Young hearts run free (young-hearts-run-free-115)
+    key=F mode=maj style=Funk tempo=115
+    WARN extra chord "F" beyond 4 beats
+    bars: C11 | C11 | C11 | C11 | F  Bb/C | C/F  Bb/C | F  Bb/C | C/F  Bb/C | Bb | Bb^7 | F  Bb/C | F  Bb/C | F  Bb/C | 
+--- Your precious love (your-precious-love-68)
+    key=Ab mode=maj style=Rock Ballad tempo=68
+    bars: Ab | Bb-  Eb7 | Ab | Bb-  Eb7 | Ab | Bb-  Eb7 | Ab | Bb-  Eb7 | Ab | Bb-/C Db Db/Eb | Ab | Bb-  Eb7 | B  Ab- |
+    ok
